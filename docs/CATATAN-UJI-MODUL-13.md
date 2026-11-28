@@ -53,3 +53,9 @@ Tidak diuji: pembuatan laporan dan upload ke GitHub, serta XAMPP di Windows.
 - `routes/web.php` dan `bootstrap/app.php` Laravel 13 tidak perlu diubah agar middleware `auth` mengarahkan tamu ke route bernama `login`, dan middleware `guest` mengarahkan user yang sudah login ke route `home`.
 - Model `User` bawaan memakai cast `'password' => 'hashed'`. Seeder memakai `DB::table()` dengan `bcrypt()` seperti modul lama; jika memakai `User::create()`, password cukup ditulis biasa karena cast akan meng-hash-nya.
 - Starter kit resmi Laravel 13 (misalnya React, Vue, atau Livewire) berbasis Tailwind, sehingga tidak dipakai di praktikum ini.
+
+## Status modul
+
+`modul-praktikum/Modul-13-Authentication-di-Laravel.docx` dibangun dari `tools/docx/content_13.py` dengan desain Modul 09–12 (16 halaman, daftar isi satu halaman, nomor halaman diisi dari render Word). Kode di modul diambil langsung dari folder `modul-13-authentication/`, dan screenshot diambil dari aplikasi yang berjalan.
+
+Belum dilakukan: pemeriksaan tampilan di Google Docs dan peletakan di Google Drive (`Week 12`).
