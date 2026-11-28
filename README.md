@@ -11,14 +11,15 @@ Repositori praktikum mata kuliah **Pengembangan Aplikasi Web**. Setiap modul pra
 | 11 | Laravel Database Tahap Dasar (MySQL, migration, seeder, raw SQL, query builder) | [`modul-11-database-dasar/`](modul-11-database-dasar) | `praktikum/modul-11-database-dasar` |
 | 12 | Laravel Database Tahap Lanjut (Eloquent ORM, relasi, Blade layout `@extends`/`@include`) | [`modul-12-database-lanjut/`](modul-12-database-lanjut) | `praktikum/modul-12-database-lanjut` |
 | 13 | Authentication di Laravel (login, logout, middleware `auth`/`guest`, seeder akun admin, tanpa `laravel/ui`) | [`modul-13-authentication/`](modul-13-authentication) | `praktikum/modul-13-authentication` |
+| 14 | Factory dan File Storage di Laravel (factory, Faker, disk `local`/`public`, upload dan download CV) | [`modul-14-factory-storage/`](modul-14-factory-storage) | `praktikum/modul-14-factory-storage` |
 
-Setiap modul adalah proyek yang berdiri sendiri: dibuat dari awal dengan `composer create-project`, tanpa kode atau dependensi bersama. Modul 10 tidak melanjutkan proyek Modul 09. Modul 11, 12, dan 13 melanjutkan materi modul sebelumnya, jadi kondisi akhir modul sebelumnya disalin ke project baru sebagai titik awal. Tidak ada `composer.json` atau `package.json` di root repositori, jadi semua perintah dijalankan di dalam folder modul.
+Setiap modul adalah proyek yang berdiri sendiri: dibuat dari awal dengan `composer create-project`, tanpa kode atau dependensi bersama. Modul 10 tidak melanjutkan proyek Modul 09. Modul 11 sampai 14 melanjutkan materi modul sebelumnya, jadi kondisi akhir modul sebelumnya disalin ke project baru sebagai titik awal. Tidak ada `composer.json` atau `package.json` di root repositori, jadi semua perintah dijalankan di dalam folder modul.
 
 ## Prasyarat
 
 - PHP 8.3 atau lebih baru (diuji dengan 8.4) dan Composer
 - Node.js dan npm (diuji dengan Node 24)
-- MySQL atau MariaDB untuk Modul 11, 12, dan 13 (diuji dengan MySQL 8.0)
+- MySQL atau MariaDB untuk Modul 11 sampai 14 (diuji dengan MySQL 8.0)
 
 ## Menjalankan sebuah modul
 
@@ -31,7 +32,7 @@ composer dev                   # jalankan server, queue, log, dan Vite sekaligus
 
 Aplikasi dapat dibuka di <http://localhost:8000>.
 
-Modul 11, 12, dan 13 memakai MySQL. Buat database `data_master` lebih dulu (lihat `DB_*` di `.env.example`), lalu jalankan `composer setup` dan `php artisan db:seed`. Untuk mengulang data dari awal: `php artisan migrate:fresh --seed`.
+Modul 11 sampai 14 memakai MySQL. Modul 14 juga membutuhkan `php artisan storage:link`. Buat database `data_master` lebih dulu (lihat `DB_*` di `.env.example`), lalu jalankan `composer setup` dan `php artisan db:seed`. Untuk mengulang data dari awal: `php artisan migrate:fresh --seed`.
 
 Jika hanya ingin server dan Vite, jalankan `php artisan serve` dan `npm run dev` di dua terminal. Setelah mengubah halaman, `npm run build` menghasilkan aset produksi.
 
@@ -44,7 +45,7 @@ php artisan test                                                   # semua tes
 php artisan test --filter=test_the_application_returns_a_successful_response   # satu tes
 ```
 
-Tes bawaan Modul 09 **gagal** (status 302, bukan 200). Ini sesuai modul: `Route::redirect('/', '/routing')` menimpa route `/` bawaan. Tes Modul 10, 11, 12, dan 13 lulus. Pada Modul 11, 12, dan 13, route `/` diarahkan ke `/employees`, dan tesnya memeriksa redirect tersebut.
+Tes bawaan Modul 09 **gagal** (status 302, bukan 200). Ini sesuai modul: `Route::redirect('/', '/routing')` menimpa route `/` bawaan. Tes Modul 10 sampai 14 lulus. Pada Modul 11 sampai 14, route `/` diarahkan ke `/employees`, dan tesnya memeriksa redirect tersebut.
 
 ## Dokumentasi
 
@@ -62,8 +63,10 @@ Alur kerja penyusunan modul (uji, simulasi ke project, penyusunan docx, pull req
 | [`docs/CATATAN-UJI-MODUL-12.md`](docs/CATATAN-UJI-MODUL-12.md) | Hasil uji Modul 12, relevansi dengan Laravel 13, dan temuan |
 | [`docs/modul-praktikum/Modul-13-Authentication-di-Laravel.docx`](docs/modul-praktikum/Modul-13-Authentication-di-Laravel.docx) | Modul praktikum 13 (pengganti modul lama "Laravel Authentication", Modul 15) |
 | [`docs/CATATAN-UJI-MODUL-13.md`](docs/CATATAN-UJI-MODUL-13.md) | Hasil uji modul lama berbasis `laravel/ui` di Laravel 13, dan hasil uji Modul 13 |
+| [`docs/modul-praktikum/Modul-14-Factory-dan-File-Storage-di-Laravel.docx`](docs/modul-praktikum/Modul-14-Factory-dan-File-Storage-di-Laravel.docx) | Modul praktikum 14 (pengganti modul lama "Factory & File Storage", Modul 16) |
+| [`docs/CATATAN-UJI-MODUL-14.md`](docs/CATATAN-UJI-MODUL-14.md) | Hasil uji modul lama Factory & File Storage di Laravel 13, dan hasil uji Modul 14 |
 
-File `.docx` Modul 11, 12, dan 13 dibangun dengan skrip di [`tools/docx/`](tools/docx) (lihat README di folder itu).
+File `.docx` Modul 11 sampai 14 dibangun dengan skrip di [`tools/docx/`](tools/docx) (lihat README di folder itu).
 
 Kode di folder modul mengikuti modul cetaknya, termasuk bagian yang sengaja berurutan atau bertumpuk untuk keperluan latihan (misalnya urutan route di Modul 09). Karena itu, kode tidak dirapikan dengan formatter.
 

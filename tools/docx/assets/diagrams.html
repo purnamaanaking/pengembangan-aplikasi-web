@@ -135,4 +135,21 @@
   <div class="lbl" style="left:558px; top:180px">berhasil: redirect()-&gt;intended()</div>
   <div class="lbl" style="left:218px; top:318px; width:650px">Jika email atau password salah, browser kembali ke form login dengan pesan error.</div>
 </div>
+
+<!-- 6. Disk storage Modul 14 -->
+<div class="d" id="storage14" style="height:360px">
+  <div class="t">Dua disk bawaan Laravel 13: local (privat) dan public</div>
+  <div class="b hi" style="left:28px; top:80px; width:380px; height:110px"><h>Disk local (default)</h><s>storage/app/private</s><s>Storage::disk('local') atau Storage::...</s></div>
+  <div class="b hi" style="left:488px; top:80px; width:380px; height:110px"><h>Disk public</h><s>storage/app/public</s><s>Storage::disk('public')</s></div>
+  <div class="b soft" style="left:28px; top:236px; width:380px; height:78px"><h>Hanya lewat controller</h><s>Storage::download() setelah login</s></div>
+  <div class="b soft" style="left:488px; top:236px; width:380px; height:78px"><h>public/storage (symbolic link)</h><s>http://localhost:8000/storage/...</s></div>
+  <svg width="896" height="360">
+    <defs><marker id="a7" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f7bd8"/></marker></defs>
+    <path d="M218 190 L218 232" stroke="#2f7bd8" stroke-width="2" marker-end="url(#a7)"/>
+    <path d="M678 190 L678 232" stroke="#2f7bd8" stroke-width="2" marker-end="url(#a7)"/>
+  </svg>
+  <div class="lbl" style="left:228px; top:204px">contoh: file CV karyawan</div>
+  <div class="lbl" style="left:688px; top:198px">php artisan storage:link</div>
+  <div class="lbl" style="left:28px; top:326px; width:840px">Isi disk local tidak bisa dibuka langsung dari browser (403). Isi disk public bisa dibuka siapa saja yang tahu URL-nya.</div>
+</div>
 </body></html>
