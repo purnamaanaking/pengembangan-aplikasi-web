@@ -2,7 +2,7 @@
 
 Skrip untuk membangun file modul praktikum (`docs/modul-praktikum/*.docx`) dengan desain yang sama seperti Modul 09 dan 10: sampul gelap, daftar isi bernomor, blok kode berwarna, kotak catatan, header dan footer bernomor halaman.
 
-Saat ini dipakai untuk Modul 11 dan 12. Modul 09 dan 10 dibuat dengan skrip lain yang tidak tersimpan. Docx Modul 10 dipakai sebagai basis desain (styles, header, footer, theme, latar sampul), dan keduanya disesuaikan untuk Google Docs dengan `gdocs_compat.py` dan `retoc.py`.
+Saat ini dipakai untuk Modul 11, 12, dan 13. Modul 09 dan 10 dibuat dengan skrip lain yang tidak tersimpan. Docx Modul 10 dipakai sebagai basis desain (styles, header, footer, theme, latar sampul), dan keduanya disesuaikan untuk Google Docs dengan `gdocs_compat.py` dan `retoc.py`.
 
 ## Isi folder
 
@@ -66,7 +66,7 @@ Daftar isi harus muat satu halaman. Jika meluber ke halaman berikutnya, gabungka
 ## Screenshot dan diagram
 
 - Screenshot diambil dari aplikasi yang berjalan dengan viewport 1000 piksel dan skala 1,5 (hasil 1500 piksel lebar), supaya navbar Bootstrap tampil penuh.
-- Diagram ditulis di `assets/diagrams.html`. Render setiap elemen `#erd`, `#flow11`, `#rel12`, dan `#blade12` dengan skala 1,5, misalnya lewat Playwright.
+- Diagram ditulis di `assets/diagrams.html`. Render setiap elemen `#erd`, `#flow11`, `#rel12`, `#blade12`, dan `#auth13` dengan skala 1,5, misalnya lewat Playwright.
 
 ## Kompatibel dengan Google Docs
 

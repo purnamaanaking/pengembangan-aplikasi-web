@@ -107,4 +107,32 @@
     <path d="M684 180 L684 202" stroke="#b5b2ab" stroke-width="2" marker-end="url(#a4)"/>
   </svg>
 </div>
+
+<!-- 5. Alur login Modul 13 -->
+<div class="d" id="auth13" style="height:350px">
+  <div class="t">Middleware auth menjaga halaman, LoginController memeriksa akun</div>
+  <div class="b" style="left:28px; top:80px; width:150px; height:78px"><h>Browser</h><s>GET /employees</s></div>
+  <div class="b hi" style="left:218px; top:80px; width:190px; height:78px"><h>Middleware auth</h><s>sudah login?</s></div>
+  <div class="b" style="left:448px; top:80px; width:200px; height:78px"><h>EmployeeController</h><s>index()</s></div>
+  <div class="b" style="left:688px; top:80px; width:180px; height:78px"><h>View</h><s>employee.index</s></div>
+  <div class="b soft" style="left:218px; top:226px; width:190px; height:78px"><h>Form login</h><s>GET lalu POST /login</s></div>
+  <div class="b hi" style="left:448px; top:226px; width:200px; height:78px"><h>LoginController</h><s>authenticate()</s></div>
+  <div class="b soft" style="left:688px; top:226px; width:180px; height:78px"><h>Tabel users</h><s>Auth::attempt()</s></div>
+  <svg width="896" height="350">
+    <defs><marker id="a5" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f7bd8"/></marker>
+          <marker id="a6" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b5b2ab"/></marker></defs>
+    <path d="M178 119 L214 119" stroke="#b5b2ab" stroke-width="2" marker-end="url(#a6)"/>
+    <path d="M408 119 L444 119" stroke="#2f7bd8" stroke-width="2" marker-end="url(#a5)"/>
+    <path d="M648 119 L684 119" stroke="#b5b2ab" stroke-width="2" marker-end="url(#a6)"/>
+    <path d="M313 158 L313 222" stroke="#2f7bd8" stroke-width="2" marker-end="url(#a5)"/>
+    <path d="M408 265 L444 265" stroke="#b5b2ab" stroke-width="2" marker-end="url(#a6)"/>
+    <path d="M648 255 L684 255" stroke="#b5b2ab" stroke-width="2" marker-end="url(#a6)"/>
+    <path d="M684 279 L652 279" stroke="#b5b2ab" stroke-width="2" marker-end="url(#a6)"/>
+    <path d="M548 226 L548 162" stroke="#2f7bd8" stroke-width="2" marker-end="url(#a5)"/>
+  </svg>
+  <div class="lbl" style="left:412px; top:62px">sudah</div>
+  <div class="lbl" style="left:322px; top:180px">belum: redirect ke /login</div>
+  <div class="lbl" style="left:558px; top:180px">berhasil: redirect()-&gt;intended()</div>
+  <div class="lbl" style="left:218px; top:318px; width:650px">Jika email atau password salah, browser kembali ke form login dengan pesan error.</div>
+</div>
 </body></html>
