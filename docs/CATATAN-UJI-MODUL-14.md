@@ -62,3 +62,7 @@ Tidak diuji: pembuatan laporan dan upload ke GitHub, serta XAMPP di Windows.
 ## Status modul
 
 `modul-praktikum/Modul-14-Factory-dan-File-Storage-di-Laravel.docx` dibangun dari `tools/docx/content_14.py` dengan desain Modul 09–13 (20 halaman, daftar isi satu halaman, nomor halaman diisi dari render Word). Kode di modul diambil langsung dari folder `modul-14-factory-storage/`, dan screenshot diambil dari aplikasi yang berjalan.
+
+Pemeriksaan Google Docs (29 November 2026): docx dikonversi ke Google Docs dan diekspor ke PDF. Jumlah halaman sama dengan Word (20), sampul satu halaman, footer rata kanan, titik-titik daftar isi tampil, dan nomor halaman ke-47 entri daftar isi cocok dengan halaman tiap heading.
+
+Modul diletakkan di Google Drive `Week 12` sebagai Google Docs bernama `12 - PAK - PAW - Modul 14 Praktikum - Factory dan File Storage di Laravel 13`, dibagikan "siapa saja yang memiliki link dapat melihat". Modul lama "Factory & File Storage (Modul 16 Praktikum)" sudah berada di `Week 12/_OLD`.
