@@ -60,7 +60,7 @@ Struktur folder (per 22 November 2026):
 | `Week 01` sampai `Week 16` | Materi per pertemuan. Week 08 untuk UTS, Week 14 dan 15 untuk responsi, Week 16 untuk UAS |
 | `Week 10` | Modul 09 dan Modul 10, slide, dan file pendukung (`laravel.png`, `main.svg`) |
 | `Week 11` | Modul 11 dan Modul 12 |
-| `Week 12` | Modul lama "Laravel Authentication" dan "Factory & File Storage" di `_OLD`. Modul 13 (Authentication) menggantikan "Laravel Authentication"; "Factory & File Storage" kandidat modul berikutnya |
+| `Week 12` | Modul lama "Laravel Authentication" dan "Factory & File Storage" di `_OLD`. Modul 13 (`12 - PAK - PAW - Modul 13 Praktikum - Authentication di Laravel 13`) menggantikan "Laravel Authentication"; "Factory & File Storage" kandidat modul berikutnya |
 | `_OLD` di dalam folder minggu | Versi lama yang sudah diganti |
 | `Penilaian`, `RPS PAW Ganjil 2627.pdf` | Bukan bagian alur ini |
 

@@ -58,4 +58,6 @@ Tidak diuji: pembuatan laporan dan upload ke GitHub, serta XAMPP di Windows.
 
 `modul-praktikum/Modul-13-Authentication-di-Laravel.docx` dibangun dari `tools/docx/content_13.py` dengan desain Modul 09–12 (16 halaman, daftar isi satu halaman, nomor halaman diisi dari render Word). Kode di modul diambil langsung dari folder `modul-13-authentication/`, dan screenshot diambil dari aplikasi yang berjalan.
 
-Belum dilakukan: pemeriksaan tampilan di Google Docs dan peletakan di Google Drive (`Week 12`).
+Pemeriksaan Google Docs (29 November 2026): docx dikonversi ke Google Docs dan diekspor ke PDF. Jumlah halaman sama dengan Word (16), sampul satu halaman, footer rata kanan, titik-titik daftar isi tampil, dan nomor halaman ke-37 entri daftar isi cocok dengan halaman tiap heading.
+
+Modul diletakkan di Google Drive `Week 12` sebagai Google Docs bernama `12 - PAK - PAW - Modul 13 Praktikum - Authentication di Laravel 13`. Modul lama "Laravel Authentication (Modul 15 Praktikum)" sudah berada di `Week 12/_OLD`.
