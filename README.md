@@ -33,7 +33,7 @@ composer dev                   # jalankan server, queue, log, dan Vite sekaligus
 
 Aplikasi dapat dibuka di <http://localhost:8000>.
 
-Modul 11 sampai 15 memakai MySQL. Modul 14 dan 15 juga membutuhkan `php artisan storage:link`. Buat database `data_master` lebih dulu (lihat `DB_*` di `.env.example`), lalu jalankan `composer setup` dan `php artisan db:seed`. Untuk mengulang data dari awal: `php artisan migrate:fresh --seed`.
+Modul 11 sampai 15 memakai MySQL. Modul 14 dan 15 juga membutuhkan `php artisan storage:link`, dan Modul 15 membutuhkan `php artisan alert:install` (file `public/vendor/sweetalert` tidak ikut di-commit karena pola `vendor/` di `.gitignore`). Buat database `data_master` lebih dulu (lihat `DB_*` di `.env.example`), lalu jalankan `composer setup` dan `php artisan db:seed`. Untuk mengulang data dari awal: `php artisan migrate:fresh --seed`.
 
 Jika hanya ingin server dan Vite, jalankan `php artisan serve` dan `npm run dev` di dua terminal. Setelah mengubah halaman, `npm run build` menghasilkan aset produksi.
 
