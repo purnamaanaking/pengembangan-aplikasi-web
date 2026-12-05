@@ -414,7 +414,7 @@ def fill(b):
     ])
     b.p('**Pengayaan (tidak wajib):** buat route `/chart-data` yang mengembalikan data grafik dalam format JSON, lalu ambil datanya '
         'dari JavaScript dengan `fetch()`, seperti cara DataTables server-side mengambil data.')
-    b.h2('10.2 Unggah project ke GitHub')
+    b.h2('10.2 Unggah project ke GitHub', page_break=True)
     b.steps([
         'Buat repository **public** baru di akun GitHub Anda. Jangan menambahkan README, `.gitignore`, atau license, agar tidak terjadi konflik saat push pertama.',
         'Di folder project, jalankan perintah berikut. Ganti `<URL repository>` dengan alamat repository yang baru dibuat.',

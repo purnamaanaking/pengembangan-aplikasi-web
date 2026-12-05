@@ -71,3 +71,7 @@ Tidak diuji: Windows/XAMPP (ekstensi `zip` dan `gd`), pembuatan laporan, dan upl
 ## Status modul
 
 `modul-praktikum/Modul-15-Third-Party-Packages-di-Laravel.docx` dibangun dari `tools/docx/content_15.py` dengan desain Modul 09–14 (23 halaman, daftar isi satu halaman, nomor halaman diisi dari render Word). Kode di modul diambil langsung dari folder `modul-15-third-party-packages/`, kecuali kode tahap tengah Bab 3 dan Bab 7 yang ditulis di `content_15.py` dan diuji terpisah. Screenshot diambil dari aplikasi yang berjalan.
+
+Pemeriksaan Google Docs (6 Desember 2026): docx dikonversi ke Google Docs dan diekspor ke PDF. Pada percobaan pertama, subbab 10.2 jatuh di halaman 22 (Word: 23), sehingga heading itu diberi `page_break=True`. Setelah itu jumlah halaman sama dengan Word (23), sampul satu halaman, footer rata kanan, titik-titik daftar isi tampil, dan nomor halaman ke-49 entri daftar isi cocok dengan halaman tiap heading.
+
+Modul diletakkan di Google Drive `Week 13` sebagai Google Docs bernama `13 - PAK - PAW - Modul 15 Praktikum - Third Party Packages di Laravel 13`, dengan akses "siapa saja yang memiliki link dapat melihat". Modul lama "Laravel 3rd Packages (Modul 17 Praktikum)" dan slide-nya sudah berada di `Week 13/_OLD`.
