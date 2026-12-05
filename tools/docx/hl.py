@@ -167,7 +167,52 @@ def sql(line):
     return out
 
 
-LEXERS = {'PHP': php, 'HTML': blade, 'BLADE': blade, 'BASH': bash, 'ENV': env, 'SQL': sql, 'TEXT': lambda l: [(l, DEF, False)]}
+JS_KW = set('''import from export default const let var new if else return function true false null undefined
+this async await for of in while class extends'''.split())
+
+
+def js(line):
+    """JavaScript (dan isi <script> di view): kata kunci, string, angka, komentar //, nama fungsi."""
+    out = []
+    for m in re.finditer(r"//.*$|'[^']*'|\"[^\"]*\"|`[^`]*`|\d+(?:\.\d+)?|[A-Za-z_$][\w$]*|\s+|.", line):
+        t = m.group()
+        if t.startswith('//'):
+            out.append((t, COM, True))
+        elif t[0] in '\'"`':
+            out.append((t, STR, False))
+        elif t[0].isdigit():
+            out.append((t, NUM, False))
+        elif t in JS_KW:
+            out.append((t, KW, False))
+        elif re.match(r'[A-Za-z_$]', t):
+            rest = line[m.end():]
+            if rest.startswith('('):
+                out.append((t, FN, False))
+            elif t[0].isupper():
+                out.append((t, CLS, False))
+            else:
+                out.append((t, DEF, False))
+        else:
+            out.append((t, DEF, False))
+    return out
+
+
+def scss(line):
+    if line.lstrip().startswith('//'):
+        return [(line, COM, True)]
+    out = []
+    for m in re.finditer(r"@\w+|'[^']*'|\"[^\"]*\"|\s+|[^\s'\"]+", line):
+        t = m.group()
+        if t.startswith('@'):
+            out.append((t, KW, False))
+        elif t[0] in '\'"':
+            out.append((t, STR, False))
+        else:
+            out.append((t, DEF, False))
+    return out
+
+
+LEXERS = {'PHP': php, 'HTML': blade, 'BLADE': blade, 'BASH': bash, 'ENV': env, 'SQL': sql, 'JS': js, 'SCSS': scss, 'TEXT': lambda l: [(l, DEF, False)]}
 
 
 def merge(tokens):
