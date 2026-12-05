@@ -22,7 +22,7 @@ Setiap modul dikerjakan sebagai project Laravel 13 tersendiri di folder `modul-N
 4. Jalankan dan uji aplikasinya:
    - `npm run build` (view memakai `@vite`), `php artisan serve`, dan `php artisan test`.
    - Uji setiap halaman lewat HTTP: status, isi tabel, validasi form, CSRF (419 tanpa token), dan alur tambah, ubah, hapus.
-   - Untuk modul database, pakai MySQL lokal dengan database `data_master`. Modul 11 sampai 14 memakai satu database yang sama, jadi `migrate:fresh --seed` di salah satu project mengosongkan data keduanya. Kembalikan data ke kondisi seed setelah pengujian.
+   - Untuk modul database, pakai MySQL lokal dengan database `data_master`. Modul 11 sampai 15 memakai satu database yang sama, jadi `migrate:fresh --seed` di salah satu project mengosongkan data keduanya. Kembalikan data ke kondisi seed setelah pengujian.
 5. Penyimpangan dari modul (misalnya route `/` diarahkan ke `/employees`) dicatat di catatan uji dan ditulis juga di docx, supaya kode dan modul tetap sama.
 
 ## 3. Susun docx yang rapi di Word dan Google Docs
@@ -61,6 +61,7 @@ Struktur folder (per 22 November 2026):
 | `Week 10` | Modul 09 dan Modul 10, slide, dan file pendukung (`laravel.png`, `main.svg`) |
 | `Week 11` | Modul 11 dan Modul 12 |
 | `Week 12` | Modul lama "Laravel Authentication" dan "Factory & File Storage" di `_OLD`. Modul 13 (`12 - PAK - PAW - Modul 13 Praktikum - Authentication di Laravel 13`) menggantikan "Laravel Authentication"; Modul 14 (`12 - PAK - PAW - Modul 14 Praktikum - Factory dan File Storage di Laravel 13`) menggantikan "Factory & File Storage" |
+| `Week 13` | Modul lama "Laravel 3rd Packages" (Modul 17) dan slide-nya di `_OLD`. Modul 15 (`13 - PAK - PAW - Modul 15 Praktikum - Third Party Packages di Laravel 13`) menggantikannya |
 | `_OLD` di dalam folder minggu | Versi lama yang sudah diganti |
 | `Penilaian`, `RPS PAW Ganjil 2627.pdf` | Bukan bagian alur ini |
 

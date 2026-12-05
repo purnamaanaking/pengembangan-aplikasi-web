@@ -152,4 +152,32 @@
   <div class="lbl" style="left:688px; top:198px">php artisan storage:link</div>
   <div class="lbl" style="left:28px; top:326px; width:840px">Isi disk local tidak bisa dibuka langsung dari browser (403). Isi disk public bisa dibuka siapa saja yang tahu URL-nya.</div>
 </div>
+
+<!-- Modul 15: DataTables server-side -->
+<div class="d" id="dt15" style="height:370px">
+  <div class="t">DataTables server-side: tabel meminta data per halaman lewat AJAX</div>
+  <div class="b" style="left:28px; top:80px; width:150px; height:78px"><h>Browser</h><s>GET /employees</s></div>
+  <div class="b" style="left:218px; top:80px; width:190px; height:78px"><h>EmployeeController</h><s>index()</s></div>
+  <div class="b" style="left:448px; top:80px; width:200px; height:78px"><h>View</h><s>employee.index</s><s>hanya &lt;thead&gt;</s></div>
+  <div class="b hi" style="left:688px; top:80px; width:180px; height:78px"><h>DataTables</h><s>new DataTable()</s></div>
+  <div class="b soft" style="left:218px; top:236px; width:190px; height:78px"><h>Tabel employees</h><s>with('position')</s></div>
+  <div class="b hi" style="left:448px; top:236px; width:200px; height:78px"><h>getData()</h><s>datatables()-&gt;of()</s></div>
+  <div class="b soft" style="left:688px; top:236px; width:180px; height:78px"><h>JSON</h><s>recordsTotal, data</s></div>
+  <svg width="896" height="370">
+    <defs><marker id="a7" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f7bd8"/></marker>
+          <marker id="a8" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#b5b2ab"/></marker></defs>
+    <path d="M178 119 L214 119" stroke="#b5b2ab" stroke-width="2" marker-end="url(#a8)"/>
+    <path d="M408 119 L444 119" stroke="#b5b2ab" stroke-width="2" marker-end="url(#a8)"/>
+    <path d="M648 119 L684 119" stroke="#b5b2ab" stroke-width="2" marker-end="url(#a8)"/>
+    <path d="M720 158 L606 232" stroke="#2f7bd8" stroke-width="2" marker-end="url(#a7)"/>
+    <path d="M448 265 L412 265" stroke="#b5b2ab" stroke-width="2" marker-end="url(#a8)"/>
+    <path d="M408 289 L444 289" stroke="#b5b2ab" stroke-width="2" marker-end="url(#a8)"/>
+    <path d="M648 275 L684 275" stroke="#2f7bd8" stroke-width="2" marker-end="url(#a7)"/>
+    <path d="M820 236 L820 162" stroke="#2f7bd8" stroke-width="2" marker-end="url(#a7)"/>
+  </svg>
+  <div class="lbl" style="left:470px; top:178px">AJAX: GET /getEmployees</div>
+  <div class="lbl" style="left:830px; top:190px; width:60px">isi baris</div>
+  <div class="lbl" style="left:28px; top:332px; width:840px">Setiap kali halaman, urutan, atau kata pencarian berubah, DataTables mengirim request baru dan hanya menerima baris yang ditampilkan.</div>
+</div>
+
 </body></html>

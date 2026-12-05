@@ -2,7 +2,7 @@
 
 Skrip untuk membangun file modul praktikum (`docs/modul-praktikum/*.docx`) dengan desain yang sama seperti Modul 09 dan 10: sampul gelap, daftar isi bernomor, blok kode berwarna, kotak catatan, header dan footer bernomor halaman.
 
-Saat ini dipakai untuk Modul 11 sampai 14. Modul 09 dan 10 dibuat dengan skrip lain yang tidak tersimpan. Docx Modul 10 dipakai sebagai basis desain (styles, header, footer, theme, latar sampul), dan keduanya disesuaikan untuk Google Docs dengan `gdocs_compat.py` dan `retoc.py`.
+Saat ini dipakai untuk Modul 11 sampai 15. Modul 09 dan 10 dibuat dengan skrip lain yang tidak tersimpan. Docx Modul 10 dipakai sebagai basis desain (styles, header, footer, theme, latar sampul), dan keduanya disesuaikan untuk Google Docs dengan `gdocs_compat.py` dan `retoc.py`.
 
 ## Isi folder
 
@@ -10,7 +10,7 @@ Saat ini dipakai untuk Modul 11 sampai 14. Modul 09 dan 10 dibuat dengan skrip l
 | --- | --- |
 | `content_NN.py` | Isi modul NN: metadata sampul (`META`) dan fungsi `fill(b)` yang menyusun bab demi bab |
 | `gen.py` | Pembangun dokumen: heading, paragraf, daftar, tabel, kotak catatan, blok kode, gambar, daftar isi, sampul |
-| `hl.py` | Syntax highlighting (PHP, HTML/Blade, BASH, ENV, SQL) dengan palet warna Modul 09/10 |
+| `hl.py` | Syntax highlighting (PHP, HTML/Blade, BASH, ENV, SQL, JS, SCSS) dengan palet warna Modul 09/10 |
 | `src.py` | Mengambil kode langsung dari folder `modul-NN-*/`, supaya isi modul sama dengan kode yang sudah diuji |
 | `build.py` | `python3 build.py NN` membuat `out/mNN.docx` |
 | `render.sh` | Mengekspor docx ke PDF lewat Microsoft Word (macOS) |
@@ -55,7 +55,7 @@ b.h1('3. Database dan konfigurasi')          # bab, masuk daftar isi
 b.h2('3.1 Jalankan MySQL')                    # subbab, masuk daftar isi
 b.p('Teks biasa dengan `kode` dan **tebal**.')
 b.bullets([...]); b.steps([...]); b.checks([...])
-b.code('PHP', method(M, CTRL, 'index'))      # label: PHP, HTML, BASH, ENV, SQL
+b.code('PHP', method(M, CTRL, 'index'))      # label: PHP, HTML, BASH, ENV, SQL, JS, SCSS
 b.note('catatan', 'Teks ...')                 # juga: laravel13, perhatian, analisis, screenshot
 b.table(['Kolom A', 'Kolom B'], rows, [4819, 4819])   # lebar kolom total 9638
 b.image(asset('m11-list.png'), 'Keterangan gambar.', 'Teks alternatif')
@@ -66,7 +66,7 @@ Daftar isi harus muat satu halaman. Jika meluber ke halaman berikutnya, gabungka
 ## Screenshot dan diagram
 
 - Screenshot diambil dari aplikasi yang berjalan dengan viewport 1000 piksel dan skala 1,5 (hasil 1500 piksel lebar), supaya navbar Bootstrap tampil penuh.
-- Diagram ditulis di `assets/diagrams.html`. Render setiap elemen `#erd`, `#flow11`, `#rel12`, `#blade12`, `#auth13`, dan `#storage14` dengan skala 1,5, misalnya lewat Playwright.
+- Diagram ditulis di `assets/diagrams.html`. Render setiap elemen `#erd`, `#flow11`, `#rel12`, `#blade12`, `#auth13`, `#storage14`, dan `#dt15` dengan skala 1,5, misalnya lewat Playwright.
 
 ## Kompatibel dengan Google Docs
 
